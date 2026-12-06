@@ -568,7 +568,6 @@ body::after {
   color: var(--muted);
   font-size: 0.7rem;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
   white-space: nowrap;
 }
 
